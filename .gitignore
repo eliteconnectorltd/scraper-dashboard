@@ -6,7 +6,7 @@ dist
 dist-ssr
 .vite
 
-# TypeScript build info
+# TypeScript build info 
 *.tsbuildinfo
 
 # Local env / overrides
